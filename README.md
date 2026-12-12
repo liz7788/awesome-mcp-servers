@@ -164,6 +164,7 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 
 | Name | Description | Install | Stars |
 |------|-------------|---------|-------|
+| [FairValid](https://github.com/moonlitnayeem/fairvalid-ai) | Verify supplied email addresses; hosted account and credits required | [Remote setup](https://fairvalid.com/help/mcp) | [![](https://img.shields.io/github/stars/moonlitnayeem/fairvalid-ai?style=flat-square)](https://github.com/moonlitnayeem/fairvalid-ai) |
 | [Slack](https://github.com/modelcontextprotocol/servers-archived) | Channel management and messaging | `npx -y @modelcontextprotocol/server-slack` | — |
 | [Slack (Advanced)](https://github.com/korotovsky/slack-mcp-server) | DMs, Group DMs, GovSlack, smart history | See repo | [![](https://img.shields.io/github/stars/korotovsky/slack-mcp-server?style=flat-square)](https://github.com/korotovsky/slack-mcp-server) |
 | [Discord](https://github.com/v-3/discordmcp) | Discord bot with channel and message management | `npx -y discord-mcp` | [![](https://img.shields.io/github/stars/v-3/discordmcp?style=flat-square)](https://github.com/v-3/discordmcp) |
