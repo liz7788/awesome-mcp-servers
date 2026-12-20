@@ -159,6 +159,7 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 | [Apple Native](https://github.com/supermemoryai/apple-mcp) | Apple Reminders, Calendar, Notes, Contacts, Maps (macOS) | `npx -y install-mcp apple-mcp` | [![](https://img.shields.io/github/stars/supermemoryai/apple-mcp?style=flat-square)](https://github.com/supermemoryai/apple-mcp) |
 | [Google Calendar](https://github.com/nspady/google-calendar-mcp) | Manage Google Calendar events with multi-account support | See repo | [![](https://img.shields.io/github/stars/nspady/google-calendar-mcp?style=flat-square)](https://github.com/nspady/google-calendar-mcp) |
 | [WayStation](https://github.com/WayStation-ai/mcp) | Universal connector for Notion, Monday, Airtable, and more | `npx -y @waystation/mcp` | [![](https://img.shields.io/github/stars/WayStation-ai/mcp?style=flat-square)](https://github.com/WayStation-ai/mcp) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ## Communication & Email
 
