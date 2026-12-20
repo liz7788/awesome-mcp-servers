@@ -210,6 +210,7 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 | Name | Description | Install | Stars |
 |------|-------------|---------|-------|
 | [HubSpot](https://developers.hubspot.com/mcp) | Securely connect AI clients to HubSpot CRM data | Remote MCP | — |
+| [Leadsets](https://github.com/leadsets/leadsets-mcp) | B2B people and company search, enrichment and email verification | Remote MCP: `https://mcp.leadsets.ai` | [![](https://img.shields.io/github/stars/leadsets/leadsets-mcp?style=flat-square)](https://github.com/leadsets/leadsets-mcp) |
 | [Salesforce](https://github.com/LokiMCPUniverse/salesforce-mcp-server) | Full CRM integration with query, create, update, delete | See repo | [![](https://img.shields.io/github/stars/LokiMCPUniverse/salesforce-mcp-server?style=flat-square)](https://github.com/LokiMCPUniverse/salesforce-mcp-server) |
 
 ## Security & Identity
