@@ -146,6 +146,8 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 | [LangChain](https://github.com/langchain-ai/langchain-mcp-adapters) | Bridge MCP tools into LangChain/LangGraph agents | `pip install langchain-mcp-adapters` | [![](https://img.shields.io/github/stars/langchain-ai/langchain-mcp-adapters?style=flat-square)](https://github.com/langchain-ai/langchain-mcp-adapters) |
 | [ReactBits](https://github.com/ibelick/reactbits) | 135+ animated React component patterns for AI reference | See repo | [![](https://img.shields.io/github/stars/ibelick/reactbits?style=flat-square)](https://github.com/ibelick/reactbits) |
 
+| [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) | No-signup private AI discovery: uncensored and abliterated model routes. | `npx -y sealedin-mcp@0.2.0` | [![GitHub](https://img.shields.io/github/stars/sealedin/sealedin.github.io?style=flat-square)](https://github.com/sealedin/sealedin.github.io) |
+
 ## Productivity & Project Management
 
 | Name | Description | Install | Stars |
