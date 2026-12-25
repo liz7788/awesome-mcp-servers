@@ -210,6 +210,7 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 | Name | Description | Install | Stars |
 |------|-------------|---------|-------|
 | [HubSpot](https://developers.hubspot.com/mcp) | Securely connect AI clients to HubSpot CRM data | Remote MCP | — |
+| [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) | LinkedIn and email outreach campaigns, inbox, leads and reports | Remote MCP: `https://mcp.linkedcamp.com/mcp` | [![](https://img.shields.io/github/stars/LinkedCamp/linkedcamp-mcp?style=flat-square)](https://github.com/LinkedCamp/linkedcamp-mcp) |
 | [Salesforce](https://github.com/LokiMCPUniverse/salesforce-mcp-server) | Full CRM integration with query, create, update, delete | See repo | [![](https://img.shields.io/github/stars/LokiMCPUniverse/salesforce-mcp-server?style=flat-square)](https://github.com/LokiMCPUniverse/salesforce-mcp-server) |
 
 ## Security & Identity
