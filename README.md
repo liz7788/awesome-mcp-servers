@@ -224,6 +224,7 @@ MCP is an open protocol (now part of the [Linux Foundation](https://www.linuxfou
 
 | Name | Description | Install | Stars |
 |------|-------------|---------|-------|
+| [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) | Measure AI responses and inspect the available signals and provenance. | [MCPB bundle](https://github.com/neomundi-io/neomundi-measurement-mcp/releases/latest) | [![](https://img.shields.io/github/stars/neomundi-io/neomundi-measurement-mcp?style=social)](https://github.com/neomundi-io/neomundi-measurement-mcp/stargazers) |
 | [Sentry](https://github.com/getsentry/sentry-mcp) | Error monitoring and AI-powered root cause analysis | Remote MCP | [![](https://img.shields.io/github/stars/getsentry/sentry-mcp?style=flat-square)](https://github.com/getsentry/sentry-mcp) |
 | [Datadog](https://github.com/DataDog/datadog-mcp-server) | Infrastructure monitoring, APM, and log analysis | Remote MCP | [![](https://img.shields.io/github/stars/DataDog/datadog-mcp-server?style=flat-square)](https://github.com/DataDog/datadog-mcp-server) |
 | [PagerDuty](https://github.com/PagerDuty/mcp-server-pagerduty) | Incident management and on-call scheduling | `npx -y @pagerduty/mcp-server` | [![](https://img.shields.io/github/stars/PagerDuty/mcp-server-pagerduty?style=flat-square)](https://github.com/PagerDuty/mcp-server-pagerduty) |
